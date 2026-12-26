@@ -1,0 +1,19 @@
+{
+  "name": "windows-live-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/check.test.mjs",
+    "selftest": "node setup.mjs --check",
+    "sdk": "node test/sdk.mjs",
+    "live": "node test/live.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3"
+  }
+}

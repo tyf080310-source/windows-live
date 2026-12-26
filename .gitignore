@@ -1,0 +1,12 @@
+.build/
+dist/
+node_modules/
+install-result.json
+test-result.json
+*.zip
+*.log
+*.pdb
+.DS_Store
+
+*.exe
+.env*
